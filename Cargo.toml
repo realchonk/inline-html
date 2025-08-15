@@ -2,6 +2,7 @@
 name = "inline-html"
 version = "0.1.0"
 edition = "2024"
+description = "Write html! {} in Rust"
 license = "ISC"
 authors = ["Benjamin Stürz <benni@stuerz.xyz>"]
 repository = "https://github.com/realchonk/inline-html"
